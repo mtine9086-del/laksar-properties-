@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  basePath: '/laksar-properties-',
   // Fully static export — deployable on Vercel, Netlify, GitHub Pages or any static host.
   output: 'export',
   trailingSlash: true,
